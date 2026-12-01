@@ -2343,3 +2343,7 @@ repos:
     info: KaTrain is a Go/Baduk/Weiqi playing and teaching app with a variety of AIs.
     developer: mogoweb
     developer_id: "1333855"
+  - repo: cn.org.linyaps.qemu
+    info: 虚拟机例子
+    developer: myml
+    developer_id: "13045857"
