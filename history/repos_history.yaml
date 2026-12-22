@@ -2347,3 +2347,7 @@ repos:
     info: 虚拟机例子
     developer: myml
     developer_id: "13045857"
+  - repo: org.deepin.base.compat.i386
+    info: 32-bit (i386) runtime libraries for org.deepin.base, shipped as a linyaps extension.
+    developer: ziggy1030
+    developer_id: "39146681"
